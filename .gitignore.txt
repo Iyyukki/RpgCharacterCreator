@@ -1,0 +1,41 @@
+## --- NET / C# ---
+# Dossiers de compilation
+[Bb]in/
+[Oo]bj/
+# Fichiers de publication
+publish/
+# Fichiers de log
+*.log
+
+## --- JetBrains (Rider, Resharper) ---
+# Dossier de configuration de l'IDE
+.idea/
+*.sln.iml
+# Cache de l'analyseur de code
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Visual Studio (au cas où tu l'utiliserais un jour) ---
+.vs/
+[Tt]est[Rr]esults/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.clw
+*.ncb
+*.aps
+*.uwprojs
+
+## --- OS / Divers ---
+# Fichiers système
+.DS_Store
+Thumbs.db
+# Fichiers temporaires
+*.swp
+*~
+# Archive NuGet
+*.nupkg
+# Dossier des paquets (si restaurés localement)
+packages/
